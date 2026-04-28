@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Blogs | Vinu and Associates</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body { font-family:'Inter',sans-serif; }
+h1,h2,h3 { font-family:'Playfair Display',serif; }
+
+/* Animation */
+.fade-up {
+  opacity:0;
+  transform:translateY(30px);
+  transition:all 0.8s ease;
+}
+.fade-up.show {
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Image zoom */
+.card-img {
+  transition: transform 0.6s ease;
+}
+.group:hover .card-img {
+  transform: scale(1.08);
+}
+</style>
+</head>
+
+<body class="bg-[#F8FAFC] text-[#0A2540]">
+
+<!-- NAVBAR -->
+<nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b">
+  <div class="max-w-6xl mx-auto px-6 h-[80px] flex justify-between items-center">
+
+    <div class="flex items-center gap-3 h-full">
+      <div class="h-[60px] w-[120px] flex items-center">
+          <img src="Images/VNA.png" alt="Logo" class="h-full w-full object-contain">
+      </div>
+      <span class="font-semibold tracking-wide text-lg">Vinu & Associates</span>
+    </div>
+
+    <div class="hidden md:flex gap-8 text-sm text-gray-600 items-center">
+      <a href="HomePage.html" class="hover:text-[#C9A14A]">Home</a>
+      <a href="Services.html" class="hover:text-[#C9A14A]">Services</a>
+      <a href="AboutUs.html" class="hover:text-[#C9A14A]">About</a>
+      <a href="Blogs.html" class="text-[#C9A14A] font-semibold">Blogs</a>
+      <a href="Contact.html" class="hover:text-[#C9A14A]">Contact</a>
+
+      <button class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition">
+        Consultation
+      </button>
+    </div>
+
+    <button id="menu-btn" class="md:hidden text-3xl focus:outline-none">☰</button>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 bg-white border-t">
+    <div class="flex flex-col gap-4 text-gray-700">
+
+      <div class="flex justify-end">
+        <button id="close-btn" class="text-3xl">✕</button>
+      </div>
+
+      <a href="HomePage.html">Home</a>
+      <a href="Services.html">Services</a>
+      <a href="AboutUs.html">About</a>
+      <a href="Blogs.html" class="text-[#C9A14A] font-semibold">Blogs</a>
+      <a href="Contact.html">Contact</a>
+
+      <button class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition">
+        Consultation
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="text-center py-28 px-6 bg-gradient-to-br from-[#0A2540] to-[#163A5F] text-white">
+  <div class="max-w-3xl mx-auto fade-up">
+    <p class="text-xs uppercase tracking-widest text-gray-300 mb-4">Insights & Updates</p>
+    <h1 class="text-5xl md:text-6xl mb-6">The Knowledge Hub</h1>
+    <p class="text-gray-300 text-lg">Regulatory updates, legal analysis, and insights from our team.</p>
+  </div>
+</section>
+
+<!-- BLOG GRID -->
+<section class="py-20 px-6">
+  <div class="max-w-5xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-10 fade-up">
+
+      <!-- BLOG CARD -->
+      <a href="Blogs/DPDP.html" class="group bg-white rounded-xl shadow hover:shadow-xl overflow-hidden">
+        <div class="h-56 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c"
+               class="w-full h-full object-cover card-img">
+          <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+            <span class="text-white text-sm">Data Privacy</span>
+          </div>
+        </div>
+        <div class="p-6">
+          <p class="text-xs text-[#C9A14A] mb-2">December 2024 · DPDP Act</p>
+          <h3 class="text-xl mb-3 group-hover:text-[#C9A14A]">
+            Understanding the Digital Personal Data Protection Act
+          </h3>
+          <p class="text-gray-600 text-sm">The DPDP Act marks a watershed moment for data governance in India.</p>
+          <p class="mt-4 font-semibold">Read More →</p>
+        </div>
+      </a>
+
+      <!-- BLOG 2 -->
+      <a href="#" class="group bg-white rounded-xl shadow hover:shadow-xl overflow-hidden">
+        <div class="h-56 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85"
+               class="w-full h-full object-cover card-img">
+        </div>
+        <div class="p-6">
+          <p class="text-xs text-[#C9A14A] mb-2">December 2024</p>
+          <h3 class="text-xl mb-3">New Small Company Definition</h3>
+          <p class="text-gray-600 text-sm">Expanded relief with hidden compliance gaps.</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+
+<!-- FOOTER -->
+<footer class="bg-[#0A2540] text-gray-300 py-16 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-12 text-sm">
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Vinu & Associates</h4>
+      <p>Trusted Legal Advisory</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Expertise</h4>
+      <p>Company Secretarial<br>Financial Securities<br>Risk & Governance<br>DPDP Compliance</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Links</h4>
+      <p>Blogs<br>Privacy<br>Terms</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Office</h4>
+      <p>Bangalore, Kochi</p>
+    </div>
+
+  </div>
+
+  <div class="text-center text-xs mt-12">© 2024 Vinu & Associates</div>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+const elements = document.querySelectorAll('.fade-up');
+
+function reveal() {
+  elements.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      el.classList.add('show');
+    }
+  });
+}
+
+// FIX: run on load + scroll
+window.addEventListener('load', reveal);
+window.addEventListener('scroll', reveal);
+
+// mobile menu
+const menuBtn = document.getElementById('menu-btn');
+const closeBtn = document.getElementById('close-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+
+menuBtn.addEventListener('click', () => {
+  mobileMenu.classList.remove('hidden');
+});
+
+closeBtn.addEventListener('click', () => {
+  mobileMenu.classList.add('hidden');
+});
+</script>
+
+</body>
+</html>

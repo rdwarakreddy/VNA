@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Services | Vinu and Associates</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+h1,h2,h3 { font-family: 'Playfair Display', serif; }
+
+/* Animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body class="bg-[#F8FAFC] text-[#0A2540]">
+
+<!-- NAVBAR -->
+<nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b">
+  <div class="max-w-6xl mx-auto px-6 h-[80px] flex justify-between items-center">
+
+    <!-- LOGO -->
+    <div class="flex items-center gap-3 h-full">
+
+      <!-- LOGO CONTAINER (FIXED HEIGHT) -->
+      <div class="h-[60px] w-[120px] flex items-center">
+          <img src="Images/VNA.png" alt="Logo" class="h-full w-full object-contain">
+      </div>
+
+      <span class="font-semibold tracking-wide text-lg">Vinu & Associates</span>
+    </div>
+
+    <!-- DESKTOP MENU -->
+    <div class="hidden md:flex gap-8 text-sm text-gray-600 items-center">
+      <a href="HomePage.html" class="hover:text-[#C9A14A]">Home</a>
+      <a href="Services.html" class="text-[#C9A14A] font-semibold">Services</a>
+      <a href="AboutUs.html" class="hover:text-[#C9A14A]">About</a>
+      <a href="Blogs.html" class="hover:text-[#C9A14A]">Blogs</a>
+      <a href="Contact.html" class="hover:text-[#C9A14A]">Contact</a>
+
+      <button class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition">
+        Consultation
+      </button>
+    </div>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button id="menu-btn" class="md:hidden text-3xl focus:outline-none">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 bg-white border-t menu-transition">
+    <div class="flex flex-col gap-4 text-gray-700">
+
+      <div class="flex justify-end">
+        <button id="close-btn" class="text-3xl">✕</button>
+      </div>
+
+      <a href="HomePage.html" class="hover:text-[#C9A14A]">Home</a>
+      <a href="Services.html" class="text-[#C9A14A] font-semibold">Services</a>
+      <a href="AboutUs.html" class="hover:text-[#C9A14A]">About</a>
+      <a href="Blogs.html" class="hover:text-[#C9A14A]">Blogs</a>
+      <a href="Contact.html" class="hover:text-[#C9A14A]">Contsact</a>
+
+      <button class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition">
+        Consultation
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="text-center py-28 px-6 bg-gradient-to-br from-[#0A2540] to-[#163A5F] text-white">
+  <div class="max-w-3xl mx-auto fade-up">
+
+    <p class="text-xs uppercase tracking-widest text-gray-300 mb-4">
+      Our Expertise
+    </p>
+
+    <h1 class="text-5xl md:text-6xl mb-6 leading-tight">
+      Enable. Empower. Ethically.
+    </h1>
+
+    <p class="text-gray-300 text-lg">
+      Comprehensive corporate law and compliance solutions — tailored to your business stage, sector, and growth ambitions.
+    </p>
+
+  </div>
+</section>
+
+<!-- SERVICE 1 -->
+<section class="py-20 px-6">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center fade-up">
+
+    <div class="p-2 bg-white rounded-2xl shadow hover:shadow-xl transition">
+      <img class="w-full aspect-[4/3] object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnYTuL6SbeXiCpIBLRqk_EIC0mfIN7zWBounNJoHCVzh0pZdn59vSt73lWhQd4E_XlD3Uk7JM1YbTxXcS2EYPuerXbIF3oWba_10jTOI-QVrXWnDH8bBRxz5cQ2QuC1yw4xgzHipdisP4k9djl8x90VgxjO02tVguEA2FDDVsgAeTBx711uN3pQVewPwQaJSCXgGphk_RCrDA9iOxcNLk5A0lF2W3qQoE8VQY1B_cLTE3pA1Uj_ptPFZKa79OZDJTRXEK0cehCmlZg"/>
+    </div>
+
+    <div>
+      <p class="text-xs tracking-widest text-[#C9A14A] mb-3 uppercase">Corporate Compliance</p>
+      <h2 class="text-3xl mb-4">Company Secretarial Services</h2>
+      <p class="text-gray-600 text-sm mb-4">We act as your in-house Company Secretary — handling everything from company and LLP incorporation to ongoing retainership, MCA filings, secretarial audits, and fund-raising compliances.</p>
+
+      <ul class="text-gray-600 text-sm space-y-1 list-disc list-inside">
+        <li>Company & LLP Incorporation</li>
+        <li>CS Retainership & Advisory Services</li>
+        <li>MCA Filing — Event-based, Annual Forms, XBRL</li>
+        <li>Secretarial Audit under Companies Act, 2013</li>
+        <li>Fund Raising — Structuring & Pre/Post-investment Compliances</li>
+        <li>ESOP & Sweat Equity — Drafting & Implementation</li>
+        <li>Mergers, Amalgamations, Takeovers & Acquisitions</li>
+        <li>Strike Off, Winding Up & CSR Advisory</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICE 2 -->
+<section class="py-20 px-6 bg-gray-50">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center fade-up">
+
+    <div>
+      <p class="text-xs tracking-widest text-[#C9A14A] mb-3 uppercase">Securities & Compliance</p>
+      <h2 class="text-3xl mb-4">Advisory to Financial Securities</h2>
+      <p class="text-gray-600 text-sm mb-4">Complex regulatory landscapes require sophisticated maps...</p>
+
+      <ul class="text-gray-600 text-sm space-y-1 list-disc list-inside">
+        <li>SEBI Compliance & Listing Obligations</li>
+        <li>Capital Market Transactions & IPO Support</li>
+        <li>Investment Compliance & FDI Advisory</li>
+        <li>FEMA & RBI Compliances</li>
+        <li>Representation before SEBI, NCLT & RD</li>
+      </ul>
+    </div>
+
+    <img class="rounded-xl shadow hover:shadow-xl transition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHH5Yl0YxProJWvUj1dx0U5Iaz1MWeqF-0-Xt6nLprLtyzxj0LhzTGHt1FLEzpTBc8DxLSHCNA-FFwaxqDDlsct0eikjmqvntHiY75XEIgz6AhUBE87ybjn61FvFxHemMjljReuZsK-yd49Y4HNiYX2A0afQHW9iy0ha_gN0AKBNB5m3WcX32CjUVKLZDvAY6sMrnGye0yKFksV72027XCkXfFJX02pD3y3pPxiXvGrhRP_G7Y5aDloR7jhlfRYjaH9paPLGYEkZvQ"/>
+
+  </div>
+</section>
+
+<!-- SERVICE 3 -->
+<section class="py-20 px-6">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center fade-up">
+
+    <img class="rounded-xl shadow hover:shadow-xl transition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqpgFcFPbPgsostLvJ-OSkAvuoh0wFJCXTUqZZFNfjCxw7LdLiUKDAO5awyOzrNQG05MzftKgkL3QPAP6WFEyaAVi5gcET9DIuvRaDXZXFGOuW4wVKYFXI7IRliNaVwgfWrz1oESjPM0TjCAvOeFRSlBaW5TbFtKXDda52_1uIDC-zZ87smECvTI-fRoTFWUH8oxlfVKCsjgFF0cDcN26JJwzP38XY-xoqUuI3wGq1DWQseiKXnuMs_EWMw4WQ7ZMMiqbmrSb2tJ0V"/>
+
+    <div>
+      <p class="text-xs tracking-widest text-[#C9A14A] mb-3 uppercase">Corporate Integrity</p>
+      <h2 class="text-3xl mb-4">Risk and Governance</h2>
+      <p class="text-gray-600 text-sm mb-4">Institutional stability is built on the bedrock of robust governance...</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- DPDP -->
+<section class="py-24 text-center bg-[#0A2540] text-white">
+  <div class="max-w-4xl mx-auto fade-up">
+    <p class="text-xs tracking-widest text-gray-300 mb-3 uppercase">Digital Sovereignty</p>
+    <h2 class="text-4xl mb-6">DPDP Service</h2>
+    <p class="text-gray-300 mb-8">The Digital Personal Data Protection Act demands a shift...</p>
+
+    <a href="Contact.html">
+      <button class="bg-[#C9A14A] text-black px-8 py-4 hover:bg-[#E5C97A] transition shadow-lg">
+        Explore Full DPDP Suite
+      </button>
+    </a>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="py-20 px-6 text-center">
+  <div class="max-w-5xl mx-auto fade-up">
+    <h2 class="text-4xl mb-10">Across Industries</h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+      <div class="p-4 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">IT / ITES</div>
+      <div class="p-4 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">E-Commerce</div>
+      <div class="p-4 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">Healthcare</div>
+      <div class="p-4 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">Manufacturing</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#0A2540] text-gray-300 py-16 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-12 text-sm">
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Vinu & Associates</h4>
+      <p>Trusted Legal Advisory</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Expertise</h4>
+      <p>Company Secretarial<br>Financial Securities<br>Risk & Governance<br>DPDP Compliance</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Links</h4>
+      <p>Blogs<br>Privacy<br>Terms</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold mb-3">Office</h4>
+      <p>New Delhi, India</p>
+    </div>
+
+  </div>
+
+  <div class="text-center text-xs mt-12">© 2024 Vinu & Associates</div>
+</footer>
+
+<!-- SCROLL ANIMATION -->
+<script>
+  const elements = document.querySelectorAll('.fade-up');
+
+  window.addEventListener('scroll', () => {
+    elements.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if (top < window.innerHeight - 100) {
+        el.classList.add('show');
+      }
+    });
+  });
+
+  const menuBtn = document.getElementById('menu-btn');
+  const closeBtn = document.getElementById('close-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.remove('hidden');
+  });
+
+  closeBtn.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinu and Associates</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .marquee {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .marquee-content {
+      display: flex;
+      gap: 24px;
+      width: max-content;
+      animation: scroll 30s linear infinite;
+    }
+
+    .marquee:hover .marquee-content {
+      animation-play-state: paused;
+    }
+
+    @keyframes scroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* Smooth mobile menu */
+    .menu-transition {
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+
+<body class="bg-[#F8FAFC] text-[#0A2540]">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b">
+    <div class="max-w-6xl mx-auto px-6 h-[80px] flex justify-between items-center">
+
+      <!-- LOGO -->
+      <div class="flex items-center gap-3 h-full">
+
+        <!-- LOGO CONTAINER (FIXED HEIGHT) -->
+        <div class="h-[60px] w-[120px] flex items-center">
+          <img src="Images/VNA.png" alt="Logo" class="h-full w-full object-contain">
+        </div>
+
+        <span class="font-semibold tracking-wide text-lg">Vinu & Associates</span>
+      </div>
+
+      <!-- DESKTOP MENU -->
+      <div class="hidden md:flex gap-8 text-sm text-gray-600 items-center">
+        <a href="HomePage.html" class="text-[#C9A14A] font-semibold">Home</a>
+        <a href="Services.html" class="hover:text-[#C9A14A]">Services</a>
+        <a href="AboutUs.html" class="hover:text-[#C9A14A]">About</a>
+        <a href="Blogs.html" class="hover:text-[#C9A14A]">Blogs</a>
+        <a href="Contact.html" class="hover:text-[#C9A14A]">Contact</a>
+
+        <a href="Contact.html"
+          class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition inline-block text-center">
+          Consultation
+        </a>
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button id="menu-btn" class="md:hidden text-3xl focus:outline-none">
+        ☰
+      </button>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 bg-white border-t menu-transition">
+      <div class="flex flex-col gap-4 text-gray-700">
+
+        <div class="flex justify-end">
+          <button id="close-btn" class="text-3xl">✕</button>
+        </div>
+
+        <a href="HomePage.html" class="text-[#C9A14A] font-semibold">Home</a>
+        <a href="Services.html" class="hover:text-[#C9A14A]">Services</a>
+        <a href="AboutUs.html" class="hover:text-[#C9A14A]">About</a>
+        <a href="Blogs.html" class="hover:text-[#C9A14A]">Blogs</a>
+        <a href="Contact.html" class="hover:text-[#C9A14A]">Contact</a>
+
+
+        <a href="Contact.html" class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition">
+          Consultation
+        </a>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="text-center py-32 px-6 bg-gradient-to-br from-[#0A2540] to-[#163A5F] text-white">
+    <div class="max-w-3xl mx-auto fade-up">
+
+      <p class="text-xs tracking-widest text-gray-300 mb-4 uppercase">
+        Trusted Legal & Compliance Partners
+      </p>
+
+      <h1 class="text-5xl md:text-6xl mb-6 leading-tight">
+        Empowering Businesses Through Expert Legal Advisory
+      </h1>
+
+      <p class="text-gray-300 mb-10">
+        Helping businesses navigate complex regulations with clarity and confidence.
+      </p>
+
+      <div class="flex justify-center gap-4">
+        <a href="Contact.html"
+          class="bg-[#C9A14A] text-black px-6 py-3 hover:bg-[#E5C97A] transition shadow-lg inline-block text-center">
+          Schedule Consultation
+        </a>
+
+        <a href="Services.html"
+          class="border border-white px-6 py-3 hover:bg-white hover:text-[#0A2540] transition inline-block text-center">
+          Our Services
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="py-24 px-6 text-center">
+    <div class="max-w-4xl mx-auto fade-up">
+
+      <h2 class="text-4xl mb-4">Where Compliance Meets Confidence</h2>
+      <div class="w-16 h-1 bg-[#C9A14A] mx-auto mb-6"></div>
+
+      <p class="text-gray-600 italic mb-10">
+        Every business deserves a trusted legal partner delivering beyond compliance.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-8 text-left">
+
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition">
+          <h4 class="font-semibold mb-2">Enable & Empower</h4>
+          <p class="text-gray-600 text-sm">
+            Tailored strategies aligned with your growth.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition">
+          <h4 class="font-semibold mb-2">Ethics & Integrity</h4>
+          <p class="text-gray-600 text-sm">
+            Transparency and trust at every step.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHO WE SERVE -->
+  <section class="py-20 px-6 bg-gray-50 text-center">
+    <div class="max-w-5xl mx-auto fade-up">
+
+      <h2 class="text-4xl mb-10">Who We Serve</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+        <div class="p-6 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">MNCs</div>
+        <div class="p-6 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">Corporations</div>
+        <div class="p-6 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">Startups</div>
+        <div class="p-6 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">MSMEs</div>
+        <div class="p-6 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">NGOs</div>
+        <div class="p-6 bg-white rounded-lg shadow hover:bg-[#C9A14A] hover:text-white transition">Law Firms</div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="py-24 px-6 text-center">
+    <div class="max-w-5xl mx-auto fade-up">
+
+      <h2 class="text-4xl mb-12">Strategic Services</h2>
+
+      <div class="grid md:grid-cols-2 gap-10 text-left">
+
+        <div class="bg-white p-6 rounded-xl shadow border-l-4 border-[#C9A14A] hover:shadow-xl transition">
+          <h3 class="text-xl mb-3">Company Secretarial</h3>
+          <p class="text-gray-600 text-sm">Incorporation, audits, compliance, M&A, ESOPs.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow border-l-4 border-[#C9A14A] hover:shadow-xl transition">
+          <h3 class="text-xl mb-3">Financial Advisory</h3>
+          <p class="text-gray-600 text-sm">SEBI, securities law, capital markets.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow border-l-4 border-[#C9A14A] hover:shadow-xl transition">
+          <h3 class="text-xl mb-3">Risk & Governance</h3>
+          <p class="text-gray-600 text-sm">Board advisory, audits, frameworks.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow border-l-4 border-[#C9A14A] hover:shadow-xl transition">
+          <h3 class="text-xl mb-3">Data Protection</h3>
+          <p class="text-gray-600 text-sm">DPDP compliance and privacy frameworks.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (INFINITE) -->
+  <section class="py-24 bg-gray-50">
+    <div class="text-center mb-12 fade-up">
+      <h2 class="text-4xl mb-4">Client Testimonials</h2>
+      <div class="w-16 h-1 bg-[#C9A14A] mx-auto"></div>
+    </div>
+
+    <div class="marquee">
+      <div class="marquee-content">
+
+        <!-- ORIGINAL SET -->
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">Exceptional professionalism and detail.</p>
+          <p class="font-semibold text-sm">Founder</p>
+        </div>
+
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">Highly responsive and reliable team.</p>
+          <p class="font-semibold text-sm">Managing Director</p>
+        </div>
+
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">Strong governance and compliance support.</p>
+          <p class="font-semibold text-sm">CEO</p>
+        </div>
+
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">A trusted long-term legal partner.</p>
+          <p class="font-semibold text-sm">Director</p>
+        </div>
+
+        <!-- DUPLICATE SET (IMPORTANT for seamless loop) -->
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">Exceptional professionalism and detail.</p>
+          <p class="font-semibold text-sm">Founder</p>
+        </div>
+
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">Highly responsive and reliable team.</p>
+          <p class="font-semibold text-sm">Managing Director</p>
+        </div>
+
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">Strong governance and compliance support.</p>
+          <p class="font-semibold text-sm">CEO</p>
+        </div>
+
+        <div class="min-w-[320px] bg-white p-6 rounded-xl shadow">
+          <p class="text-[#C9A14A] text-3xl">“</p>
+          <p class="text-gray-600 text-sm mb-4">A trusted long-term legal partner.</p>
+          <p class="font-semibold text-sm">Director</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 text-center bg-[#0A2540] text-white">
+    <div class="max-w-3xl mx-auto fade-up">
+      <h2 class="text-4xl mb-6">Ready to build a compliance-first future?</h2>
+      <p class="text-gray-300 mb-10">Partner with experts who understand your growth.</p>
+      <a href="Consultation.html" class="bg-[#C9A14A] text-black px-8 py-4 hover:bg-[#E5C97A] transition shadow-lg">
+        Schedule Consultation
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0A2540] text-gray-300 py-16 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-12 text-sm">
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Vinu & Associates</h4>
+        <p>Trusted Legal Advisory</p>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Services</h4>
+        <p>Corporate Law<br>Compliance<br>Governance</p>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Links</h4>
+        <p>Blogs<br>Privacy<br>Terms</p>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Office</h4>
+        <p>Bangalore, Kochi</p>
+      </div>
+
+    </div>
+
+    <div class="text-center text-xs mt-12">© 2024 Vinu & Associates</div>
+  </footer>
+
+  <!-- ANIMATION SCRIPT -->
+  <script>
+    const elements = document.querySelectorAll('.fade-up');
+
+    window.addEventListener('scroll', () => {
+      elements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+          el.classList.add('show');
+        }
+      });
+    });
+
+    const menuBtn = document.getElementById('menu-btn');
+    const closeBtn = document.getElementById('close-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('hidden');
+    });
+
+    closeBtn.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+  </script>
+
+</body>
+
+</html>

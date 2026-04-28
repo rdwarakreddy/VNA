@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About Us | Vinu and Associates</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:'Inter',sans-serif;}h1,h2,h3{font-family:'Playfair Display',serif;}</style>
+</head>
+<body class="bg-white text-gray-900">
+<nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b">
+  <div class="max-w-6xl mx-auto px-6 h-[80px] flex justify-between items-center">
+
+    <div class="flex items-center gap-3 h-full">
+      <div class="h-[60px] w-[120px] flex items-center">
+          <img src="Images/VNA.png" alt="Logo" class="h-full w-full object-contain">
+      </div>
+      <span class="font-semibold tracking-wide text-lg">Vinu & Associates</span>
+    </div>
+
+    <div class="hidden md:flex gap-8 text-sm text-gray-600 items-center">
+      <a href="HomePage.html" class="hover:text-[#C9A14A]">Home</a>
+      <a href="Services.html" class="hover:text-[#C9A14A]">Services</a>
+      <a href="AboutUs.html" class="text-[#C9A14A] font-semibold">About</a>
+      <a href="Blogs.html" class="hover:text-[#C9A14A]">Blogs</a>
+      <a href="Contact.html" class="hover:text-[#C9A14A]">Contact</a>
+
+      <button class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition">
+        Consultation
+      </button>
+    </div>
+
+    <button id="menu-btn" class="md:hidden text-3xl focus:outline-none">☰</button>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 bg-white border-t">
+    <div class="flex flex-col gap-4 text-gray-700">
+
+      <div class="flex justify-end">
+        <button id="close-btn" class="text-3xl">✕</button>
+      </div>
+
+      <a href="HomePage.html">Home</a>
+      <a href="Services.html">Services</a>
+      <a href="AboutUs.html">About</a>
+      <a href="Blogs.html" class="text-[#C9A14A] font-semibold">Blogs</a>
+      <a href="Contact.html">Contact</a>
+
+      <button class="border px-4 py-2 text-sm hover:bg-[#0A2540] hover:text-white transition">
+        Consultation
+      </button>
+    </div>
+  </div>
+</nav>
+<script>
+const elements = document.querySelectorAll('.fade-up');
+
+function reveal() {
+  elements.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      el.classList.add('show');
+    }
+  });
+}
+
+// FIX: run on load + scroll
+window.addEventListener('load', reveal);
+window.addEventListener('scroll', reveal);
+
+// mobile menu
+const menuBtn = document.getElementById('menu-btn');
+const closeBtn = document.getElementById('close-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+
+menuBtn.addEventListener('click', () => {
+  mobileMenu.classList.remove('hidden');
+});
+
+closeBtn.addEventListener('click', () => {
+  mobileMenu.classList.add('hidden');
+});
+</script>
+
+<!-- HERO -->
+<section class="text-center py-24 px-6 border-b">
+  <div class="max-w-3xl mx-auto">
+    <p class="text-xs uppercase tracking-widest text-gray-500 mb-4">Who We Are</p>
+    <h1 class="text-5xl md:text-6xl leading-tight mb-6">A Trusted Partner in Legal &amp; Compliance Excellence</h1>
+    <p class="text-gray-600 text-lg">Founded on the principles of precision, integrity, and client-centricity, Vinu and Associates has grown into a comprehensive legal and compliance advisory firm serving businesses across India and globally.</p>
+  </div>
+</section>
+
+<!-- ABOUT FIRM -->
+<section class="py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+      <div>
+        <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Our Story</p>
+        <h2 class="text-4xl mb-6">Built on Decades of Expertise</h2>
+        <p class="text-gray-600 text-sm mb-4">Vinu and Associates is a firm of corporate law consultants offering company secretarial, compliance, and legal advisory services to entrepreneurs, startups, mid-size companies, and large corporations across sectors including IT, e-commerce, healthcare, manufacturing, defence, and not-for-profit.</p>
+        <p class="text-gray-600 text-sm mb-4">Our multidisciplinary team brings together rich industry experience and deep regulatory knowledge. We do not just advise — we become partners in your journey, understanding your business needs and customising solutions that deliver real outcomes.</p>
+        <p class="text-gray-600 text-sm">Over the years, happy clients have referred many more to us. They have stayed with us. They confide in us. They trust us. That trust is the foundation of everything we do.</p>
+      </div>
+      <div class="space-y-6">
+        <div class="border p-6">
+          <h4 class="font-semibold mb-1">400+ Clients Served</h4>
+          <p class="text-gray-600 text-sm">Across listed corporations, MNCs, high-value startups, and law firms.</p>
+        </div>
+        <div class="border p-6">
+          <h4 class="font-semibold mb-1">Multi-Sector Experience</h4>
+          <p class="text-gray-600 text-sm">From defence JVs and unicorn startups to not-for-profits and incubators.</p>
+        </div>
+        <div class="border p-6">
+          <h4 class="font-semibold mb-1">Pan-India &amp; Global Reach</h4>
+          <p class="text-gray-600 text-sm">Serving clients across India and supporting international entities entering Indian markets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-20 px-6 bg-gray-50 border-t">
+  <div class="max-w-5xl mx-auto text-center">
+    <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Why Choose Us</p>
+    <h2 class="text-4xl mb-12">What Sets Us Apart</h2>
+    <div class="grid md:grid-cols-3 gap-8 text-left">
+      <div>
+        <h4 class="font-semibold mb-2">Comforting Expertise</h4>
+        <p class="text-gray-600 text-sm">A rare combination of legal expertise and business maturity, enabling us to provide advice that is both technically sound and practically useful.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Regulatory Depth</h4>
+        <p class="text-gray-600 text-sm">Thorough understanding of the regulatory environment across Companies Act, SEBI, FEMA, RBI, and emerging legislation like the DPDP Act.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Proactive Solutions</h4>
+        <p class="text-gray-600 text-sm">Comprehensive and responsive business solutions — we anticipate issues before they arise and keep clients ahead of compliance deadlines.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Cross-Cultural Sensitivity</h4>
+        <p class="text-gray-600 text-sm">Experienced in working across cultures and geographies, ensuring seamless communication for Indian and international clients alike.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Professional Integrity</h4>
+        <p class="text-gray-600 text-sm">Professional excellence, personal integrity, and transparency in all dealings — not just as a policy, but as a way of working.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Trusted Network</h4>
+        <p class="text-gray-600 text-sm">Access to reliable professionals from allied domains including litigation, accounting, and financial advisory for holistic client support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRM TIMELINE -->
+<section class="py-20 px-6 border-t">
+  <div class="max-w-3xl mx-auto">
+    <p class="text-xs uppercase tracking-widest text-gray-500 mb-3 text-center">Our Journey</p>
+    <h2 class="text-4xl mb-12 text-center">Firm Timeline</h2>
+    <div class="space-y-8">
+      <div class="flex gap-6">
+        <div class="text-sm font-semibold text-gray-400 w-16 shrink-0 pt-1">2006</div>
+        <div>
+          <h4 class="font-semibold mb-1">Foundation</h4>
+          <p class="text-gray-600 text-sm">Vinu and Associates begins its entrepreneurial journey, bringing together legal expertise and business advisory under one roof.</p>
+        </div>
+      </div>
+      <div class="flex gap-6">
+        <div class="text-sm font-semibold text-gray-400 w-16 shrink-0 pt-1">2010</div>
+        <div>
+          <h4 class="font-semibold mb-1">Growing Practice</h4>
+          <p class="text-gray-600 text-sm">Expanded to serve defence JVs and MNCs, developing deep expertise in cross-border transactions and regulatory representation.</p>
+        </div>
+      </div>
+      <div class="flex gap-6">
+        <div class="text-sm font-semibold text-gray-400 w-16 shrink-0 pt-1">2015</div>
+        <div>
+          <h4 class="font-semibold mb-1">Startup Ecosystem Engagement</h4>
+          <p class="text-gray-600 text-sm">Began providing secretarial and advisory services to business incubators and their incubatees, supporting India's startup ecosystem.</p>
+        </div>
+      </div>
+      <div class="flex gap-6">
+        <div class="text-sm font-semibold text-gray-400 w-16 shrink-0 pt-1">2019</div>
+        <div>
+          <h4 class="font-semibold mb-1">Unicorn Support</h4>
+          <p class="text-gray-600 text-sm">Started assisting a fast-growing startup (now a leading Indian enterprise) through multiple fund raise transactions and regulatory milestones.</p>
+        </div>
+      </div>
+      <div class="flex gap-6">
+        <div class="text-sm font-semibold text-gray-400 w-16 shrink-0 pt-1">2022</div>
+        <div>
+          <h4 class="font-semibold mb-1">DPDP Practice Launch</h4>
+          <p class="text-gray-600 text-sm">Launched dedicated practice for data privacy and digital compliance, ahead of the DPDP Act's enactment.</p>
+        </div>
+      </div>
+      <div class="flex gap-6">
+        <div class="text-sm font-semibold text-gray-400 w-16 shrink-0 pt-1">2024</div>
+        <div>
+          <h4 class="font-semibold mb-1">National Recognition</h4>
+          <p class="text-gray-600 text-sm">Listed among top firms nationally for company secretarial excellence, reflecting our commitment to quality and client satisfaction.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-20 px-6 bg-gray-50 border-t">
+  <div class="max-w-4xl mx-auto text-center">
+    <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Client Testimonials</p>
+    <h2 class="text-4xl mb-12">Words from Our Clients</h2>
+    <div class="grid md:grid-cols-2 gap-8 text-left">
+      <div class="border p-6 bg-white">
+        <p class="text-gray-600 text-sm italic mb-4">"They have played a key role in establishing our entity in India. With vast experience, they provided valuable insights during the entire incorporation process and kept us updated at every step."</p>
+        <p class="text-sm font-semibold">Managing Director, India Development Centre (US subsidiary)</p>
+      </div>
+      <div class="border p-6 bg-white">
+        <p class="text-gray-600 text-sm italic mb-4">"A professional organisation with a humane approach. They never let the client feel the stress of government procedures and are always there to clarify doubts and hand-hold through complexities."</p>
+        <p class="text-sm font-semibold">Director, Education &amp; Health Services Company</p>
+      </div>
+      <div class="border p-6 bg-white">
+        <p class="text-gray-600 text-sm italic mb-4">"Their agreements are thorough and thought through from multiple angles. They patiently help a layman understand complex legal clauses in a simple manner — our go-to team for any legal assistance."</p>
+        <p class="text-sm font-semibold">Co-Founder &amp; CEO, Performance Solutions Company</p>
+      </div>
+      <div class="border p-6 bg-white">
+        <p class="text-gray-600 text-sm italic mb-4">"As we crossed the milestone of receiving our investment, we sincerely thank them for their patience, professionalism, and accommodating approach throughout a complex and rewarding process."</p>
+        <p class="text-sm font-semibold">Finance Head, Systems Engineering &amp; Tech Company</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 text-center">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-4xl mb-6">Partner with Us</h2>
+    <p class="text-gray-600 mb-10">Let us understand your business and craft solutions that go beyond standard compliance — enabling you to focus on what you do best.</p>
+    <a href="Contact.html"><button class="bg-black text-white px-8 py-4 text-sm">Get in Touch</button></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t py-16 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-12 text-sm">
+    <div><h4 class="font-semibold mb-3">Vinu and Associates</h4><p class="text-gray-600">Trusted Legal &amp; Compliance Advisory.</p></div>
+    <div><h4 class="font-semibold mb-3">Expertise</h4><p class="text-gray-600">Company Secretarial<br>Financial Securities<br>Risk &amp; Governance<br>DPDP Compliance</p></div>
+    <div><h4 class="font-semibold mb-3">Links</h4><p class="text-gray-600"><a href="Blogs.html" class="hover:underline">Blogs</a><br>Privacy Policy<br>Terms<br>Disclaimer</p></div>
+    <div><h4 class="font-semibold mb-3">Office</h4><p class="text-gray-600">Bangalore, Kochi</p></div>
+  </div>
+  <div class="text-center text-xs text-gray-500 mt-12">© 2024 Vinu and Associates</div>
+</footer>
+</body>
+</html>
